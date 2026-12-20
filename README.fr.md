@@ -70,7 +70,7 @@ Je partage sur [DEV.to](https://dev.to/damiensavoldelli) mes retours d'expérien
 
 **Articles publiés**
 
-- [From API-First to MCP: Designing an AI-Connected Application](https://dev.to/damiensavoldelli/from-api-first-to-mcp-designing-an-ai-connected-application-cd)
+- [From API-First to MCP: Designing an AI-Connected Application](<https://dev.to/damiensavoldelli/from-api-first-to-mcp-designing-an-ai-connected-application-cd>)
 
 **Articles en préparation**
 

@@ -70,7 +70,7 @@ I share my experience with software architecture, AI integration and engineering
 
 **Published articles**
 
-- [From API-First to MCP: Designing an AI-Connected Application](https://dev.to/damiensavoldelli/from-api-first-to-mcp-designing-an-ai-connected-application-cd)
+- [From API-First to MCP: Designing an AI-Connected Application](<https://dev.to/damiensavoldelli/from-api-first-to-mcp-designing-an-ai-connected-application-cd>)
 
 **Articles in preparation**
 
