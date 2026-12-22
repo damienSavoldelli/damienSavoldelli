@@ -4,7 +4,7 @@
 
 **Tech Lead | Software & AI Solutions Architecture | AI Engineering & Agentic Systems**
 
-[LinkedIn](https://fr.linkedin.com/in/damien-savoldelli-88a67228) · [DEV.to](https://dev.to/damiensavoldelli)
+[LinkedIn](https://www.linkedin.com/in/damien-savoldelli/) · [DEV.to](https://dev.to/damiensavoldelli)
 
 Développeur depuis 2009, aujourd'hui Tech Lead, je reste avant tout un développeur.
 
